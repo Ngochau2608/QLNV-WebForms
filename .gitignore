@@ -11,3 +11,4 @@ packages/
 *.log
 # Dữ liệu nhạy cảm
 ConnectionStrings.config
+QLNWeb/ConnectionStrings.config
